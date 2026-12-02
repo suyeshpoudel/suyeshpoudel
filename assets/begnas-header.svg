@@ -12,45 +12,52 @@
     <clipPath id="frame"><rect width="960" height="260"/></clipPath>
   </defs>
   <style>
-    .ridge { stroke-dasharray: 1000; animation: sketch 3.2s ease-out both; }
+    .scene path { stroke-dasharray: 1; animation: sketch 3.2s ease-out var(--draw-delay, 0s) both; }
+    .location { animation: reveal-location .6s ease-out 4.6s both; }
+    @keyframes reveal-location { from { opacity: 0; } to { opacity: 1; } }
     .mist { animation: drift 16s ease-in-out infinite; }
     .ripples { animation: ripple 6s ease-in-out infinite; }
     .ripples-late { animation: ripple 7s ease-in-out -3s infinite; }
     .boat { transform-origin: 467px 166px; animation: float 5s ease-in-out infinite; }
-    @keyframes sketch { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+    @keyframes sketch {
+      0% { stroke-dashoffset: 1; opacity: 0; fill-opacity: 0; }
+      10% { opacity: 1; }
+      80% { fill-opacity: 0; }
+      100% { stroke-dashoffset: 0; opacity: 1; fill-opacity: 1; }
+    }
     @keyframes drift { 0%,100% { transform: translateX(-8px); opacity: .35; } 50% { transform: translateX(10px); opacity: .7; } }
     @keyframes ripple { 0%,100% { transform: translateX(-5px); opacity: .4; } 50% { transform: translateX(6px); opacity: 1; } }
     @keyframes float { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-2px) rotate(2deg); } }
     @media (prefers-reduced-motion: reduce) {
-      .ridge,.mist,.ripples,.ripples-late,.boat { animation: none; }
-      .ridge { stroke-dasharray: none; }
+      .scene path,.mist,.ripples,.ripples-late,.boat,.location { animation: none; }
+      .scene path { stroke-dasharray: none; }
     }
   </style>
   <rect width="960" height="260" fill="#000000"/>
   <g clip-path="url(#frame)">
     <g mask="url(#scene-mask)">
     <g transform="translate(350 24) scale(.95)">
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="scene" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <!-- The ridgeline echoes the original Begnas sketch. -->
-      <path class="ridge" d="M12 89C46 92 64 69 91 72S123 61 142 57 175 71 195 65 221 74 244 80 283 81 307 72 337 55 355 58L371 44 385 23 399 44 411 42 432 57C452 62 468 50 485 51S533 71 556 74 604 85 628 83" stroke="#e8e7df" stroke-width="1.5"/>
-      <path d="M12 110C61 100 100 111 145 106S237 96 286 103 359 93 405 77 452 76 479 81 556 101 628 100" stroke="#536c80" stroke-width="1.2"/>
-      <path d="M64 122C130 115 173 125 240 117S319 116 372 103 449 96 516 109" stroke="#30475b"/>
+      <path pathLength="1" style="--draw-delay: 0.00s" d="M12 89C46 92 64 69 91 72S123 61 142 57 175 71 195 65 221 74 244 80 283 81 307 72 337 55 355 58L371 44 385 23 399 44 411 42 432 57C452 62 468 50 485 51S533 71 556 74 604 85 628 83" stroke="#e8e7df" stroke-width="1.5"/>
+      <path pathLength="1" style="--draw-delay: 0.12s" d="M12 110C61 100 100 111 145 106S237 96 286 103 359 93 405 77 452 76 479 81 556 101 628 100" stroke="#536c80" stroke-width="1.2"/>
+      <path pathLength="1" style="--draw-delay: 0.24s" d="M64 122C130 115 173 125 240 117S319 116 372 103 449 96 516 109" stroke="#30475b"/>
       <g class="mist" stroke="#a4bac9" stroke-width=".8">
-        <path d="M261 93h61m14 0h42m-88 6h82"/>
+        <path pathLength="1" style="--draw-delay: 0.36s" d="M261 93h61m14 0h42m-88 6h82"/>
       </g>
-      <path d="M12 140C101 133 168 143 258 140S396 133 461 138 565 146 628 142" stroke="#719fae" stroke-opacity=".5"/>
-      <path d="M12 153C58 156 105 174 135 191S161 211 123 220L65 240M385 240C433 224 472 221 524 210S584 195 628 190" stroke="#667f7c" stroke-width="1.3"/>
-      <path d="M28 158q7-9 16 1 8-5 14 3m36 11q5-7 12 0m461 33 15-6 12 1" stroke="#667f7c" stroke-opacity=".6"/>
+      <path pathLength="1" style="--draw-delay: 0.48s" d="M12 140C101 133 168 143 258 140S396 133 461 138 565 146 628 142" stroke="#719fae" stroke-opacity=".5"/>
+      <path pathLength="1" style="--draw-delay: 0.60s" d="M12 153C58 156 105 174 135 191S161 211 123 220L65 240M385 240C433 224 472 221 524 210S584 195 628 190" stroke="#667f7c" stroke-width="1.3"/>
+      <path pathLength="1" style="--draw-delay: 0.72s" d="M28 158q7-9 16 1 8-5 14 3m36 11q5-7 12 0m461 33 15-6 12 1" stroke="#667f7c" stroke-opacity=".6"/>
       <g class="ripples" stroke="url(#water)" stroke-width="1.4">
-        <path d="M214 158q45 3 93 0m48-7q42 3 83 0m-185 36q58 4 120 0m65 18q44 3 86 0"/>
+        <path pathLength="1" style="--draw-delay: 0.84s" d="M214 158q45 3 93 0m48-7q42 3 83 0m-185 36q58 4 120 0m65 18q44 3 86 0"/>
       </g>
       <g class="ripples-late" stroke="url(#water)" stroke-width="1.1">
-        <path d="M302 172q37 3 83 0m108 7q39 3 71 0m-359 22q38 3 78 0m23 17q44 3 94 0"/>
+        <path pathLength="1" style="--draw-delay: 0.96s" d="M302 172q37 3 83 0m108 7q39 3 71 0m-359 22q38 3 78 0m23 17q44 3 94 0"/>
       </g>
       <g class="boat">
-        <path d="M451 164h32l-6 6h-20Z" fill="#cf8965" stroke="#cf8965"/>
-        <path d="M467 141v22m-2-20-11 17h11" stroke="#deded5" stroke-width="1.2"/>
-        <path d="m479 159 11 13" stroke="#8ea8b8"/>
+        <path pathLength="1" style="--draw-delay: 1.08s" d="M451 164h32l-6 6h-20Z" fill="#cf8965" stroke="#cf8965"/>
+        <path pathLength="1" style="--draw-delay: 1.20s" d="M467 141v22m-2-20-11 17h11" stroke="#deded5" stroke-width="1.2"/>
+        <path pathLength="1" style="--draw-delay: 1.32s" d="m479 159 11 13" stroke="#8ea8b8"/>
       </g>
     </g>
     </g>
@@ -62,7 +69,7 @@
       <text x="40" y="181" fill="#a3a3a3" font-size="16">Python first · Exploring AI &amp; ML</text>
     </g>
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#a3a3a3" font-size="10" letter-spacing="1.5">
-      <text x="920" y="236" text-anchor="end">BEGNAS LAKE · POKHARA, NEPAL</text>
+      <text class="location" x="920" y="236" text-anchor="end">BEGNAS LAKE · POKHARA, NEPAL</text>
     </g>
   </g>
 </svg>
