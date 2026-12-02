@@ -33,7 +33,7 @@
       .scene path { stroke-dasharray: none; }
     }
   </style>
-  <rect width="960" height="260" fill="#000000"/>
+  <rect width="960" height="260" fill="#0d1117"/>
   <g clip-path="url(#frame)">
     <g mask="url(#scene-mask)">
     <g transform="translate(350 24) scale(.95)">
