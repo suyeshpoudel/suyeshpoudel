@@ -1,29 +1,41 @@
 <p align="center">
-  <a href="./assets/begnas-header.svg#gh-dark-mode-only"><img src="./assets/begnas-header.svg#gh-dark-mode-only" width="100%" alt="नमस्ते, I’m Suyesh Poudel. Full-stack developer building dependable software. Python first. Exploring ML beyond the notebook. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
-  <a href="./assets/begnas-header-light.svg#gh-light-mode-only"><img src="./assets/begnas-header-light.svg#gh-light-mode-only" width="100%" alt="नमस्ते, I’m Suyesh Poudel. Full-stack developer building dependable software. Python first. Exploring ML beyond the notebook. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
+  <a href="./assets/begnas-header.svg#gh-dark-mode-only"><img src="./assets/begnas-header.svg#gh-dark-mode-only" width="100%" alt="नमस्ते, I am Suyesh Poudel. Full stack developer building dependable software. Python first. Exploring AI and machine learning. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
+  <a href="./assets/begnas-header-light.svg#gh-light-mode-only"><img src="./assets/begnas-header-light.svg#gh-light-mode-only" width="100%" alt="नमस्ते, I am Suyesh Poudel. Full stack developer building dependable software. Python first. Exploring AI and machine learning. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
 </p>
 
 <p align="center">
-  <a href="https://suyesh.com.np">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/suyesh-poudel/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/suyesh_1/">Instagram</a> ·
-  <a href="mailto:suyesh127@gmail.com">Email</a>
+  <a href="https://suyesh.com.np"><strong>Portfolio ↗</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/suyesh-poudel/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://www.instagram.com/suyesh_1/">Instagram</a> &nbsp; / &nbsp;
+  <a href="mailto:suyesh127@gmail.com">Say hello ↗</a>
 </p>
 
-## Technologies
+<br>
 
-**Backend** — Python · Django · Django REST Framework · REST APIs<br>
-**Frontend** — React · HTMX · Alpine.js · Tailwind CSS<br>
-**Databases** — PostgreSQL · SQLite · Redis · Query optimization<br>
-**Cloud & deployment** — AWS EC2 / RDS / S3 · Docker · cPanel / DirectAdmin<br>
-**Testing & workflow** — Functional, regression, API, and UI testing · Git · Agile<br>
-**Tools** — GitHub · Postman · VS Code
+### A little about my work
 
-## Current direction
+I build across the stack, with Python at the core — from APIs and databases to the interfaces people use every day. I care about software that feels straightforward to use and stays dependable behind the scenes.
 
-Exploring AI and machine learning, with a focus on building practical, reliable AI-powered applications.
+**Currently exploring** &nbsp; AI and machine learning, turning ideas into practical applications beyond the notebook.
 
-## GitHub activity
+<br>
+
+### The toolkit
+
+| | Technologies |
+| :--- | :--- |
+| **Backend** | `Python` · `Django` · `Django REST Framework` · REST APIs |
+| **Frontend** | `React` · `HTMX` · `Alpine.js` · `Tailwind CSS` |
+| **Data** | `PostgreSQL` · `SQLite` · `Redis` · Query optimization |
+| **Infrastructure** | `AWS EC2 / RDS / S3` · `Docker` · cPanel / DirectAdmin |
+| **Quality** | Functional, regression, API & UI testing · Git · Agile |
+| **Everyday tools** | GitHub · Postman · VS Code |
+
+<br>
+
+### In the open
+
+A look at what I’m building, learning, and contributing to.
 
 <p align="center">
   <a href="https://github.com/suyeshpoudel#gh-light-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suyeshpoudel&amp;theme=github#gh-light-mode-only" width="320" alt="Suyesh Poudel’s GitHub statistics: stars, commits, pull requests, issues, and repositories contributed to"></a>
