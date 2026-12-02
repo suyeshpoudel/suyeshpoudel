@@ -14,7 +14,7 @@
 
 ### A little about my work
 
-I build across the stack, with Python at the core — from APIs and databases to the interfaces people use every day. I care about software that feels straightforward to use and stays dependable behind the scenes.
+I build across the stack, with Python at the core, from APIs and databases to the interfaces people use every day. I care about software that feels straightforward to use and stays dependable behind the scenes.
 
 **Currently exploring** &nbsp; AI and machine learning, turning ideas into practical applications beyond the notebook.
 
