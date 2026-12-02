@@ -1,25 +1,47 @@
-<h1 align="center">Hi 👋, I'm Suyesh Poudel</h1>
+<p align="center">
+  <a href="./assets/begnas-header.svg#gh-dark-mode-only"><img src="./assets/begnas-header.svg#gh-dark-mode-only" width="100%" alt="नमस्ते, I’m Suyesh Poudel. Full-stack developer building dependable software. Python first. Exploring ML beyond the notebook. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
+  <a href="./assets/begnas-header-light.svg#gh-light-mode-only"><img src="./assets/begnas-header-light.svg#gh-light-mode-only" width="100%" alt="नमस्ते, I’m Suyesh Poudel. Full-stack developer building dependable software. Python first. Exploring ML beyond the notebook. Animated landscape of Begnas Lake, Pokhara, Nepal."></a>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=supo21&label=Profile%20views&color=0e75b6&style=flat" alt="supo21" /> </p>
+<p align="center">
+  <a href="https://suyesh.com.np">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/suyesh-poudel/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/suyesh_1/">Instagram</a> ·
+  <a href="mailto:suyesh127@gmail.com">Email</a>
+</p>
 
-- 💬 Ask me about **python**
+## Technologies
 
-- 📫 How to reach me **suyesh127@gmail.com**
+**Backend** — Python · Django · Django REST Framework · REST APIs<br>
+**Frontend** — React · HTMX · Alpine.js · Tailwind CSS<br>
+**Databases** — PostgreSQL · SQLite · Redis · Query optimization<br>
+**Cloud & deployment** — AWS EC2 / RDS / S3 · Docker · cPanel / DirectAdmin<br>
+**Testing & workflow** — Functional, regression, API, and UI testing · Git · Agile<br>
+**Tools** — GitHub · Postman · VS Code
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=I+am+Suyesh+Poudel;currently+learning+AI+and+ML)](https://git.io/typing-svg)
+## Current direction
 
+Exploring AI and machine learning, with a focus on building practical, reliable AI-powered applications.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supo21/supo21/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supo21/supo21/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/supo21/supo21/output/github-snake.svg" />
-</picture>
+<p align="center">
+  <a href="https://github.com/suyeshpoudel#gh-light-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suyeshpoudel&amp;theme=github#gh-light-mode-only" width="320" alt="Suyesh Poudel’s GitHub statistics: stars, commits, pull requests, issues, and repositories contributed to"></a>
+  <a href="https://github.com/suyeshpoudel#gh-dark-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=suyeshpoudel&amp;theme=github_dark#gh-dark-mode-only" width="320" alt="Suyesh Poudel’s GitHub statistics: stars, commits, pull requests, issues, and repositories contributed to"></a>
+  <a href="https://github.com/suyeshpoudel?tab=repositories#gh-light-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=suyeshpoudel&amp;theme=github#gh-light-mode-only" width="320" alt="Top languages across Suyesh Poudel’s GitHub repositories"></a>
+  <a href="https://github.com/suyeshpoudel?tab=repositories#gh-dark-mode-only"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=suyeshpoudel&amp;theme=github_dark#gh-dark-mode-only" width="320" alt="Top languages across Suyesh Poudel’s GitHub repositories"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=suyeshpoudel&show_icons=true&locale=en&layout=compact" alt="suyeshpoudel" /></p>
+<p align="center">
+  <a href="https://github.com/suyeshpoudel#gh-light-mode-only"><img src="https://streak-stats.demolab.com?user=suyeshpoudel&amp;theme=github&amp;hide_border=false#gh-light-mode-only" width="640" alt="Suyesh Poudel’s total GitHub contributions since joining, current streak, and longest streak"></a>
+  <a href="https://github.com/suyeshpoudel#gh-dark-mode-only"><img src="https://streak-stats.demolab.com?user=suyeshpoudel&amp;theme=github-dark-blue&amp;hide_border=false#gh-dark-mode-only" width="640" alt="Suyesh Poudel’s total GitHub contributions since joining, current streak, and longest streak"></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=suyeshpoudel&show_icons=true&locale=en" alt="suyeshpoudel" /></p>
+<p align="center">
+  <a href="https://raw.githubusercontent.com/suyeshpoudel/suyeshpoudel/output/github-snake.svg#gh-light-mode-only"><img src="https://raw.githubusercontent.com/suyeshpoudel/suyeshpoudel/output/github-snake.svg#gh-light-mode-only" width="680" alt="Animated snake eating squares from Suyesh Poudel’s GitHub contribution graph"></a>
+  <a href="https://raw.githubusercontent.com/suyeshpoudel/suyeshpoudel/output/github-snake-dark.svg#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/suyeshpoudel/suyeshpoudel/output/github-snake-dark.svg#gh-dark-mode-only" width="680" alt="Animated snake eating squares from Suyesh Poudel’s GitHub contribution graph"></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=suyeshpoudel&" alt="suyeshpoudel" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=suyeshpoudel&amp;label=Profile%20views&amp;color=719fae&amp;style=flat" alt="Profile views for suyeshpoudel">
+</p>
