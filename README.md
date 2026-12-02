@@ -12,6 +12,9 @@
 
 <br>
 
+<dl>
+<dd>
+
 ### A little about my work
 
 I build across the stack, with Python at the core, from APIs and databases to the interfaces people use every day. I care about software that feels straightforward to use and stays dependable behind the scenes.
@@ -57,3 +60,6 @@ A look at what I’m building, learning, and contributing to.
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=suyeshpoudel&amp;label=Profile%20views&amp;color=719fae&amp;style=flat" alt="Profile views for suyeshpoudel">
 </p>
+
+</dd>
+</dl>
