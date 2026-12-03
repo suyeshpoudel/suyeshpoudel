@@ -27,12 +27,12 @@ I build across the stack, with Python at the core, from APIs and databases to th
 
 | | Technologies |
 | :--- | :--- |
-| **Backend** | `Python` · `Django` · `Django REST Framework` · `REST APIs` |
+| **Backend** | `Python` · `Django` · `Django REST Framework` · REST APIs |
 | **Frontend** | `React` · `HTMX` · `Alpine.js` · `Tailwind CSS` |
-| **Data** | `PostgreSQL` · `SQLite` · `Redis` · `Query optimization` |
-| **Infrastructure** | `AWS EC2 / RDS / S3` · `Docker` · `cPanel / DirectAdmin` |
-| **Quality** | `Functional, regression, API & UI testing` · `Git` · `Agile` |
-| **Everyday tools** | `GitHub` · `Postman` · `VS Code` |
+| **Data** | `PostgreSQL` · `SQLite` · `Redis` · Query optimization |
+| **Infrastructure** | `AWS EC2 / RDS / S3` · `Docker` · cPanel / DirectAdmin |
+| **Quality** | Functional, regression, API & UI testing · Git · Agile |
+| **Everyday tools** | GitHub · Postman · VS Code |
 
 <br>
 
